@@ -133,7 +133,7 @@ public class JadeMeterTimerLoginSyncHoldGui extends AbstractTimerGui {
         // --- 2. Usage Guide Panel ---
 
         String helpText =
-                "This timer is a JadeMeter Plugin by JADECROSS, used for \"Spike Tests\" or \"One-time Workload Tests\".\n\n" +
+                "This timer is a JadeMeter Plugin by JADECROSS, developed by MGJIN, used for \"Spike Tests\" or \"One-time Workload Tests\".\n\n" +
                         "How it works: [1. Group Threads -> 2. Wait Together -> 3. Scatter Start]\n\n" +
                         "1. Thread Group Settings\n" +
                         "   - Loop Count: Must be set to '1'.\n" +
