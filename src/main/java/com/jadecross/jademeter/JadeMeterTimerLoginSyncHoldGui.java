@@ -143,8 +143,8 @@ public class JadeMeterTimerLoginSyncHoldGui extends AbstractTimerGui {
                         "   Example 1: Multi-Step Sync (Two timers, two sync points)\n" +
                         "     Thread Group\n" +
                         "     - Login Sampler\n" +
-                        "        - Timer (Sync Step Number: 1)\n" +
                         "     - Bussiness Logic Sampler 1\n" +
+                        "        - Timer (Sync Step Number: 1)\n" +
                         "     - Bussiness Logic Sampler 2\n" +
                         "     - Bussiness Logic Sampler 3\n" +
                         "        - Timer (Sync Step Number: 2)\n" +
